@@ -1,4 +1,7 @@
 import logging
+import os
+
+os.makedirs('storage', exist_ok=True)
 
 logging.basicConfig(
     level=logging.INFO,
