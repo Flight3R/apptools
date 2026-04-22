@@ -1,7 +1,7 @@
 import os
 import sys
 import random
-from logger import logger, log
+from apptools.logger import *
 
 def load_secret(secret_key):
     log(logger.info, "Loading secret", f"{secret_key=}")
